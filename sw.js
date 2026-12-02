@@ -1,5 +1,5 @@
 // Forge service worker — offline app shell cache
-const CACHE = "forge-v2";
+const CACHE = "forge-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -7,7 +7,10 @@ const ASSETS = [
   "./icon-192.png",
   "./icon-512.png",
   "./apple-touch-icon.png",
-  "./favicon-32.png"
+  "./favicon-32.png",
+  "./howto.js",
+  "./pics.js",
+  "./howto-ui.js"
 ];
 
 self.addEventListener("install", e => {
